@@ -1,0 +1,19 @@
+concurrent.go
+  s_400f77fc72295a::t_82bb51bcd7b541 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.23",
+  "base_commit_sha": "f81f25f5e0c546fa96bc6fc6c57bf75ec60d2208",
+  "prompts": {},
+  "sessions": {
+    "s_400f77fc72295a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ae7377c0-771b-44ec-bc1f-81de45fd9da6",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "nttai3@rd.misa.com.vn <nttai3@ed.misa.com.vn>"
+    }
+  }
+}
