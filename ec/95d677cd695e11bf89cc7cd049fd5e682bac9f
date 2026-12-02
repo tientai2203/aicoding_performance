@@ -1,0 +1,19 @@
+workerpool/main.go
+  s_aea31519f797a9::t_96730fbddbf4f5 1-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.23",
+  "base_commit_sha": "ec95d677cd695e11bf89cc7cd049fd5e682bac9f",
+  "prompts": {},
+  "sessions": {
+    "s_aea31519f797a9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "228f1f00-7a23-475f-8cd0-6a8aad7dc8c0",
+        "model": "unknown"
+      },
+      "human_author": "nttai3@rd.misa.com.vn <nttai3@ed.misa.com.vn>"
+    }
+  }
+}
